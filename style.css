@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar{
+    width: 100%;
+    height: 80px;
+    background-color: #6b5444;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 20px;
+}
+.label-logo {
+    margin-right: 50px;
+    color: #f5c16c;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    margin-right: 20px;
+    border: 2px solid #f5c16c;
+    padding: 4px 10px ;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.hero-section {
+    width: 100%;
+    height: 700px;
+    background-color: #c8742f;
+    text-align: center;
+    padding-top: 120px;
+    color: #ffff;
+
+}
+.see-our-btn{
+    color: #ffff;
+    text-decoration: none;
+    background-color: #6b5444;
+    padding: 10px 12px;
+    border: 4px solid #ffff;
+    border-radius: 30px;
+    font-size: 22px;
+}
+
+.about-us{
+    text-align: center;
+    background-color: #fffaf3;
+    padding-top: 40px;
+
+}
+
+.menu-section{
+    width: 100%;
+    height: 700px;
+    background-color: #f5c16c;
+    text-align: center;
+}
+
+.menu-box{
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+
+.menu-box-icon{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #f5c16c;
+    display: inline-block;
+    margin-top: 20px;
+
+
+}
+
+.menu-box-label{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.menu-box-description{
+    margin-bottom: 20px;
+}
+
+.menu-box-btn{
+    width: 80px;
+    height: 40px;
+    background-color: #6b5444;
+    border: none;
+    color: #fff;
+    font-size: 21px;
+    border-radius: 25px;
+}
+
+.offer {
+  padding: 1.5rem 5%;
+  border-top: 5px dotted #3b2a20;
+  border-bottom: 5px dotted #3b2a20;
+  background-color: #f5c16c;
+  text-align: center;
+}
+
+.offer-text {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.offer-text strong {
+  display: inline;            /* inline: stays inside the sentence */
+  color: #b3261e;
+  text-decoration: underline;
+}
+
+.reviews-box {
+  width: 90%;
+  max-width: 600px;
+  height: 250px;              /* fixed height */
+  overflow: scroll;           /* extra reviews -> scroll to read */
+  margin: 0 auto;
+  padding: 1rem;
+  border: 3px double #c8742f;
+  border-radius: 12px;
+  background-color: white;
+  text-align: left;
+}
+
+.review {
+  margin: 0 0 1rem;
+  padding: 0.8rem;
+  border-left: 5px solid #f5c16c;
+  background-color: #fffaf3;
+  font-style: italic;
+}
+
+.reviewer {
+  font-style: normal;
+  font-weight: bold;
+  color: #c8742f;
+}
+
+
+.section-title {
+  display: block;             /* block: title gets its own line */
+  max-width: 320px;           /* underline stays short */
+  margin: 0 auto 2rem;        /* auto centers the block */
+  padding-bottom: 0.3rem;
+  border-bottom: 4px solid #c8742f;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+
+.info-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 28%;
+  min-width: 220px;
+  margin: 0.8rem;
+  padding: 1.5rem;
+  border: 2px solid #3b2a20;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.info-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.closed {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+/* visibility: hidden - invisible, but space is kept */
+.secret {
+  visibility: hidden;
+}
+
+.footer {
+  padding: 1rem;
+  background-color: #3b2a20;
+  color: #f5c16c;
+  text-align: center;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.footer p {
+  margin: 0;
+}
